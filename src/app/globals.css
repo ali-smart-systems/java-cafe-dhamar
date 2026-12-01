@@ -1,26 +1,49 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #faf6f2;
+  --foreground: #2c1810;
+  --espresso: #2c1810;
+  --espresso-light: #43261a;
+  --caramel: #c88a4b;
+  --caramel-dark: #a96d32;
+  --cream: #faf6f2;
+  --cream-soft: #f3ebe2;
+  --card: #ffffff;
+  --border-warm: #e9ded2;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-espresso: var(--espresso);
+  --color-espresso-light: var(--espresso-light);
+  --color-caramel: var(--caramel);
+  --color-caramel-dark: var(--caramel-dark);
+  --color-cream: var(--cream);
+  --color-cream-soft: var(--cream-soft);
+  --color-card: var(--card);
+  --color-border-warm: var(--border-warm);
+  --font-sans: var(--font-cairo), "Cairo", system-ui, -apple-system, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--cream);
+  color: var(--espresso);
+  font-family: var(--font-cairo), "Cairo", system-ui, -apple-system, sans-serif;
+  overflow-x: clip;
+}
+
+/* إخفاء شريط التمرير الأفقي في شريط الأقسام مع إبقاء التمرير سلساً */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
 }
